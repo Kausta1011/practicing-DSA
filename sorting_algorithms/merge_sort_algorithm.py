@@ -38,13 +38,13 @@ while a_pointer < len(a) and b_pointer < len(b):
     else:
         c.append(b[b_pointer])
         b_pointer+=1
-if a_pointer == len(a):
-    while b_pointer < len(b):
-        c.append(b[b_pointer])
-        b_pointer+=1
-elif b_pointer == len(b):
-    while a_pointer < len(a):
-        c.append(a[a_pointer])
-        a_pointer+=1
+
+while b_pointer < len(b):
+    c.append(b[b_pointer])
+    b_pointer+=1
+
+while a_pointer < len(a):
+    c.append(a[a_pointer])
+    a_pointer+=1
 
 print(c)
