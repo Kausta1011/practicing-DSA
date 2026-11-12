@@ -1,30 +1,4 @@
-
-
-
-
-
-
-
-
-
-
-
-arr = [2, 5, 7, 1, 3, 4]
-low = 0
-high = len(arr) - 1
-mid = len(arr) // 2
-temp = []
-while low <= mid:
-    if arr[low] <= arr[high]:
-        temp.append(arr[low])
-        low+=1
-    else:
-        temp.append(arr[high])
-        high-=1
-
-print(temp)
-
-
+#Separate halves for understanding
 a = [1]
 b = [1]
 c = []
@@ -48,3 +22,33 @@ while a_pointer < len(a):
     a_pointer+=1
 
 print(c)
+
+
+
+#Combined arr for the actual merge in MErge Sort
+def merge(arr, low, mid, high):
+    temp = []
+    left = low
+    right = mid+1
+    while left <= mid and right <=high:
+        if arr[left] <= arr[right]:
+            temp.append(arr[left])
+            left+=1
+        else:
+            temp.append(arr[right])
+            right+=1
+
+    while left <= mid:
+        temp.append(arr[left])
+        left+=1
+    while right <= high:
+        temp.append(arr[right])
+        right+=1
+
+    for i in range(len(temp)):
+        arr[low+i] = temp[i]
+    return arr
+
+arr = [10, 20, 30, 2, 5, 6]
+merge(arr, 0, 2, 5)      # result is not stored anywhere
+print(arr)
