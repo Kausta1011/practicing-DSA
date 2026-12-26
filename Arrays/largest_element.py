@@ -9,6 +9,9 @@
 
 class Solution:
     def largest_element(self, nums):
+
+        # return max(nums)
+        
         x = nums[0] # float('-inf) / -sys.maxsize
 
         if len(nums) == 0:
