@@ -15,7 +15,7 @@ nums = [1, 1, 1, 2, 1, 2]
 
 
 mje = nums[0]
-count = 1
+count = 0
 for i in range(len(nums)):
     if nums[i] == mje:
         count += 1
